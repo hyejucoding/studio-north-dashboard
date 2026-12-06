@@ -1,0 +1,25 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+font = "Pretendard, sans-serif"
+headingFont = "Pretendard, sans-serif"
+
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/fonts/Pretendard-Regular.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/fonts/Pretendard-SemiBold.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/fonts/Pretendard-Bold.woff2"
+weight = 700
