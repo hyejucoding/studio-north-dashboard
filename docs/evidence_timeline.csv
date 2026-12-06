@@ -1,0 +1,25 @@
+as_of,supported,reason,has_icac,ranked_first,icac_interval_below_value,leader,value_less_cost
+2024-01,False,no cohort has six observed receipts yet,,,,,
+2024-02,False,no cohort has six observed receipts yet,,,,,
+2024-03,False,no cohort has six observed receipts yet,,,,,
+2024-04,False,no cohort has six observed receipts yet,,,,,
+2024-05,False,no cohort has six observed receipts yet,,,,,
+2024-06,False,,False,True,False,search / build_skill,95.90529932891533
+2024-07,False,,False,False,False,partner / build_skill,93.8725598873489
+2024-08,False,,False,False,False,partner / build_skill,33.62706784936417
+2024-09,False,,False,False,False,partner / build_skill,115.05261538556687
+2024-10,False,,False,False,False,partner / build_skill,116.91146755994144
+2024-11,False,,False,False,False,partner / build_skill,106.01138153751764
+2024-12,False,,False,True,False,search / build_skill,148.00541205635864
+2025-01,False,,False,False,False,partner / build_skill,124.51807266413294
+2025-02,False,,False,False,False,partner / build_skill,163.77378185735998
+2025-03,False,,False,False,False,partner / build_skill,97.57596046710842
+2025-04,False,,False,False,False,partner / build_skill,143.73133736974296
+2025-05,False,,False,False,False,partner / build_skill,148.16140410703724
+2025-06,False,,False,False,False,partner / build_skill,139.35721136299625
+2025-07,False,,True,False,False,partner / build_skill,38.79730582805678
+2025-08,False,,True,False,False,partner / build_skill,39.821012288074684
+2025-09,False,,True,False,False,partner / build_skill,51.22418340087415
+2025-10,False,,True,True,False,search / build_skill,87.33276804418145
+2025-11,False,,True,False,False,partner / build_skill,47.02095408145024
+2025-12,True,,True,True,True,search / build_skill,129.09954407283848
